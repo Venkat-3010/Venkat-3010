@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Venkatesan</h1>
 <h3 align="center">A passionate developer from India</h3>
 
-## Selected projects
+## projects
 
 <table>
   <tr>
