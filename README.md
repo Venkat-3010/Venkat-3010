@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Venkatesan</h1>
 <h3 align="center">A passionate developer from India</h3>
 
-## projects
+## Projects
 
 <table>
   <tr>
@@ -40,7 +40,7 @@
 
 ## About me
 
-- 🌱 I’m currently learning **MERN stack**
+- 🌱 I’m currently learning **Azure and Gen AI**
 
 - 📫 How to reach me **akashvenkat47@gmail.com**
 
