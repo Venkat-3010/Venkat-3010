@@ -1,5 +1,13 @@
-<h1 align="center">Hi 👋, I'm Venkatesan</h1>
-<h3 align="center">A passionate developer from India</h3>
+<img src="https://raw.githubusercontent.com/Venkat-3010/Venkat-3010/main/assets/profile-header.svg" width="100%" alt="Venkatesan N · Full-stack developer based in India">
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/venkatesan-n-b894a6105/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:akashvenkat47@gmail.com">akashvenkat47@gmail.com</a>
+</p>
+
+I build web applications and developer tools with **TypeScript** and **Python**. I’m especially interested in how software handles everyday failures, like a booking request sent twice or a browser tab that’s out of date.
+
+I’m currently exploring **Azure and generative AI**, with a focus on extracting information from documents and checking the work of AI coding agents.
 
 ## Projects
 
@@ -38,11 +46,26 @@
   </tr>
 </table>
 
-## About me
+## Open source contributions
 
-- 🌱 I’m currently learning **Azure and Gen AI**
+### ReactPlay · Language translator
 
-- 📫 How to reach me **akashvenkat47@gmail.com**
+I built a [translation app](https://github.com/reactplay/react-play/tree/main/src/plays/language-translater) that lets people swap languages, copy the original or translated text and hear either version read aloud.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+[Merged pull request #1488](https://github.com/reactplay/react-play/pull/1488) · April 2024
+
+### React ChatBotify · Midnight Black
+
+I created [Midnight Black](https://github.com/react-chatbotify/community-themes/tree/main/themes/midnight_black), a dark theme for the chat window, message bubbles and input controls, and included a [visual preview](https://github.com/react-chatbotify/community-themes/blob/main/themes/midnight_black/0.1.0/display.png).
+
+[Merged pull request #5](https://github.com/react-chatbotify/community-themes/pull/5) · April 2024
+
+## Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| Frontend | TypeScript, JavaScript, React, HTML, CSS, Vite |
+| Backend | Node.js, Fastify, Express, Python, FastAPI |
+| Databases | PostgreSQL, SQLite, Azure SQL, MongoDB |
+| Cloud & deployment | Azure Blob Storage, Azure Service Bus, Docker, GitHub Actions |
+| Testing & tooling | Vitest, Node.js test runner, Git |

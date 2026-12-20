@@ -1,4 +1,4 @@
-[← Venkatesan’s projects](https://github.com/Venkat-3010#selected-projects)
+[← Venkatesan’s projects](https://github.com/Venkat-3010#projects)
 
 # Quick Park
 

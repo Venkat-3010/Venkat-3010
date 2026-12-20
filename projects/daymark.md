@@ -1,4 +1,4 @@
-[← Venkatesan’s projects](https://github.com/Venkat-3010#selected-projects)
+[← Venkatesan’s projects](https://github.com/Venkat-3010#projects)
 
 # Daymark
 
@@ -33,4 +33,4 @@ All four automated tests passed locally. They cover reopening saved data, the ta
 
 A single workspace version is a deliberate compromise for a local, single-operator app. Even an unrelated change can make an open form stale. For a shared workspace, I’d consider versioning individual tasks so that two people editing different records could both save.
 
-[Back to all projects](https://github.com/Venkat-3010#selected-projects)
+[Back to all projects](https://github.com/Venkat-3010#projects)
